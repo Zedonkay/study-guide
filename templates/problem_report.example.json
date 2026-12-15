@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "run_id": "P01-example-run",
+  "report_id": "P01-example-run-revision-1",
+  "problem_id": "P01",
+  "source": {
+    "path": "courses/my-course/practice/sources/practice_exam.pdf",
+    "page": 2
+  },
+  "chat": {
+    "thread_id": null,
+    "host_id": null
+  },
+  "status": "awaiting_learner",
+  "current_subpart": 1,
+  "pending_prompt": "Replace with the actual unanswered task; do not invent learner work.",
+  "attempts": [],
+  "assistance": [],
+  "first_errors": [],
+  "skill_evidence": [],
+  "independent_performance": "No learner attempt observed.",
+  "next_action": "Wait for the learner in this problem chat."
+}

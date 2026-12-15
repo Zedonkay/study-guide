@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "source_pdf": "sources/practice.pdf",
+  "problem_count": 1,
+  "formula_sheet_pages": [],
+  "problems": [
+    {
+      "id": "COURSE01",
+      "topic": "topic-from-syllabus",
+      "title": "Short problem description",
+      "pdf_problem": 1,
+      "pdf_page": 1,
+      "parts": 2,
+      "packet": "problems/COURSE01.md",
+      "homework": "Exact homework problem locator",
+      "lectures": "Verified lecture page locator"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Optional PDF search-text extraction only. No packages needed for registration,
+# Office XML/text import, fresh-course setup or integrity checks.
+pypdf>=5

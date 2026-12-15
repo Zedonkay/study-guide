@@ -1,0 +1,3 @@
+# Preserve original attachment bytes.
+*.pdf -text
+*.png -text

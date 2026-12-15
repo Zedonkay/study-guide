@@ -1,0 +1,28 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+runs/
+tmp/
+# Machine-local editor configuration and generated build intermediates
+.vscode/
+*.aux
+*.log
+*.out
+*.toc
+
+# New uploads and transient intake locks
+courses/*/materials/inbox/*
+!courses/*/materials/inbox/.gitkeep
+*.lock
+
+# Course materials and learner records stay local by default.
+# Remove these lines only in a private fork you are entitled to share.
+courses/*
+!courses/README.md
